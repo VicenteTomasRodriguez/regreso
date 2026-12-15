@@ -252,6 +252,8 @@
     b.style.setProperty("--r", (((i * 37) % 11) - 5) * 0.9 + "deg");
     b.style.setProperty("--y", (((i * 53) % 7) - 3) * 3 + "px");
     const img = document.createElement("img"); img.loading = "lazy"; img.decoding = "async"; img.alt = "Foto nuestra " + i; img.src = `img/m${pad(i)}.jpg`;
+    let intentos = 0; // si una foto falla al cargar, la reintenta sola
+    img.addEventListener("error", () => { if (intentos++ < 4) setTimeout(() => { img.src = `img/m${pad(i)}.jpg?r=${intentos}`; }, 600 * intentos); });
     const pie = document.createElement("span"); pie.textContent = (C.fotosPie && C.fotosPie[i - 1]) || "";
     b.append(img, pie);
     b.onclick = () => { $("#visorImg").src = `img/f${pad(i)}.jpg`; $("#visorPie").textContent = pie.textContent; visor.showModal(); };
