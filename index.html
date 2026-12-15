@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Regreso</title>
+<meta name="claude:search" content="Página de cuenta regresiva con estética victoriana steampunk: papel envejecido, latón y relojes mecánicos de números ámbar. Muestra el tiempo que falta en meses, semanas, días, horas y minutos, un mapa antiguo con un avión que avanza por la ruta, cartas selladas que se abren solas con canciones y QR, y un corcho con polaroids. Parecida a un reloj de cuenta atrás o álbum de recuerdos.">
+<meta name="theme-color" content="#1a110a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Special+Elite&family=Share+Tech+Mono&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="gears" aria-hidden="true"></div>
+
+<header class="cabecera">
+  <p class="sobretitulo">— Oficina de Correos y Regresos · Est. 2026 —</p>
+  <h1 id="titulo">El Regreso</h1>
+  <p class="subtitulo" id="subtitulo"></p>
+  <div class="relojes-lugares">
+    <div class="lugar"><span class="lugar-nombre" id="origenNombre"></span><span class="lugar-hora" id="origenHora">--:--</span></div>
+    <div class="lugar-eje" aria-hidden="true">⚙</div>
+    <div class="lugar"><span class="lugar-nombre" id="destinoNombre"></span><span class="lugar-hora" id="destinoHora">--:--</span></div>
+  </div>
+</header>
+
+<main>
+
+  <!-- RELOJ PRINCIPAL -->
+  <section class="principal marco" id="principal">
+    <div class="foto-fondo" id="principalFoto"></div>
+    <div class="cristal">
+      <p class="placa">Faltan para estar juntos</p>
+      <div class="digitos-fila" id="principalDigitos"></div>
+      <div class="progreso-barra" role="progressbar" aria-label="Progreso del camino">
+        <div class="progreso-relleno" id="barraRelleno"></div>
+        <span class="progreso-texto" id="barraTexto"></span>
+      </div>
+      <p class="fechas-linea" id="fechasLinea"></p>
+    </div>
+  </section>
+
+  <!-- MAPA -->
+  <section class="seccion">
+    <h2 class="rotulo"><span>La ruta</span></h2>
+    <div class="mapa-caja marco">
+      <svg id="mapa" viewBox="0 0 520 780" role="img" aria-label="Mapa de la ruta de Bartlett a Viña del Mar"></svg>
+      <div class="mapa-lateral">
+        <p class="placa">Posición actual del aeroplano</p>
+        <p class="mapa-pct" id="mapaPct">0 %</p>
+        <p class="mapa-dato" id="mapaDato"></p>
+        <ul class="leyenda">
+          <li><i class="l-hecho"></i> Camino ya recorrido</li>
+          <li><i class="l-resto"></i> Camino por recorrer</li>
+          <li><i class="l-pto"></i> Bartlett → Boston → Santiago → Viña</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- OTROS RELOJES -->
+  <section class="seccion">
+    <h2 class="rotulo"><span>Todas las formas de medir lo mismo</span></h2>
+    <div class="rejilla-relojes" id="rejilla"></div>
+  </section>
+
+  <!-- HITOS -->
+  <section class="seccion">
+    <h2 class="rotulo"><span>Correspondencia sellada</span></h2>
+    <p class="nota">Cada carta se abre sola cuando llega su momento.</p>
+    <div class="cartas" id="cartas"></div>
+  </section>
+
+  <!-- CORCHO -->
+  <section class="seccion">
+    <h2 class="rotulo"><span>Tablón de recuerdos</span></h2>
+    <div class="corcho" id="corcho"></div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <p>Hecho con engranajes, cariño y mucha paciencia.</p>
+  <p class="pie-chico">⚙ Bartlett → Boston → Santiago → Viña ⚙</p>
+</footer>
+
+<!-- Carta abierta -->
+<dialog id="carta" class="dialogo">
+  <div class="papel" id="cartaPapel"></div>
+</dialog>
+
+<!-- Foto ampliada -->
+<dialog id="visor" class="dialogo visor">
+  <figure><img id="visorImg" alt=""><figcaption id="visorPie"></figcaption></figure>
+  <button class="cerrar" id="visorCerrar" aria-label="Cerrar">✕</button>
+</dialog>
+
+<!-- Celebración -->
+<div id="fiesta" class="fiesta" hidden>
+  <canvas id="confeti"></canvas>
+  <div class="fiesta-texto"><p>¡Llegó el día!</p><span>Se acabó la distancia</span></div>
+</div>
+
+<script src="js/qrcode.js"></script>
+<script src="js/config.js"></script>
+<script src="js/map.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

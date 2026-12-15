@@ -1,0 +1,14 @@
+EL REGRESO — cómo usarlo
+=========================
+
+Abrir:   doble clic en index.html (o publicarlo para tener un link).
+Cambiar: todo está en js/config.js (fechas, textos, canciones, pies de foto).
+
+Probar otra fecha sin esperar (cambia el "ahora" de la página):
+  index.html?now=2027-02-02T10:00:00-03:00
+
+Links de Spotify exactos:
+  En js/config.js, dentro de "cancion", agrega  url: "https://open.spotify.com/track/..."
+  El QR se genera solo a partir de ese link.
+
+Fotos: img/f01..f20.jpg (grandes) y img/m01..m20.jpg (medianas). Las originales están en Fotos/.
