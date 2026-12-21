@@ -66,7 +66,8 @@ window.CONFIG = {
 
     { titulo: "Llevamos un 10 %",
       cuando: { pct: 10 },
-      mensaje: "Un décimo del camino recorrido. Cada día que pasa es uno que ya no falta." },
+      mensaje: "Un décimo del camino recorrido. Cada día que pasa es uno que ya no falta.",
+      cancion: { titulo: "BIMEL", artista: "Álvaro Díaz" } },
 
     { titulo: "Llevamos un 25 %",
       cuando: { pct: 25 },
@@ -75,7 +76,8 @@ window.CONFIG = {
 
     { titulo: "Faltan 10 semanas",
       cuando: { faltan: { dias: 70 } },
-      mensaje: "Diez semanas. Dicho así suena a poquito, ¿no?" },
+      mensaje: "Diez semanas. Dicho así suena a poquito, ¿no?",
+      cancion: { titulo: "Por Qué Será", artista: "Lucho RK" } },
 
     { titulo: "Llevamos un 33 %",
       cuando: { pct: 33.33 },
@@ -84,7 +86,8 @@ window.CONFIG = {
 
     { titulo: "Faltan 8 semanas",
       cuando: { faltan: { dias: 56 } },
-      mensaje: "Dos meses justos. Empieza a oler a reencuentro." },
+      mensaje: "Dos meses justos. Empieza a oler a reencuentro.",
+      cancion: { titulo: "Tu Jardín con Enanitos", artista: "Melendi" } },
 
     { titulo: "¡Llevamos la mitad!",
       cuando: { pct: 50 },
@@ -98,7 +101,8 @@ window.CONFIG = {
 
     { titulo: "Llevamos un 66 %",
       cuando: { pct: 66.66 },
-      mensaje: "Dos tercios del camino. La meta ya se ve desde aquí." },
+      mensaje: "Dos tercios del camino. La meta ya se ve desde aquí.",
+      cancion: { titulo: "Mil Vidas", artista: "Mora" } },
 
     { titulo: "Faltan 4 semanas",
       cuando: { faltan: { dias: 28 } },
@@ -122,12 +126,14 @@ window.CONFIG = {
 
     { titulo: "Falta 1 día",
       cuando: { faltan: { dias: 1 } },
-      mensaje: "Mañana. Mañana. ¡MAÑANA!" },
+      mensaje: "Mañana. Mañana. ¡MAÑANA!",
+      cancion: { titulo: "WELTiTA", artista: "Bad Bunny" } },
 
     { titulo: "¡Hoy llego!",
       cuando: { faltan: { dias: 0 } },
       tipo: "cupon",
       mensaje: "Se acabó la distancia.",
+      cancion: { titulo: "M.A.I", artista: "Milo J" },
       cupon: {
         titulo: "Cupón de besos",
         detalle: "Válido por 100 besos",
